@@ -8,11 +8,20 @@ venv/
 .venv/
 # PyCharm配置
 .idea/
+out/
+build/
+*.iml
 # jupyter
 *.ipynb_checkpoints
 # 模型权重、大文件
 *.bin
 *.safetensors
 *.ckpt
+# 存放BGE模型的文件夹【核心！】
+model/
 # 系统文件
 .DS_Store
+Thumbs.db
+# FAISS索引缓存文件
+*.index
+*.npy
