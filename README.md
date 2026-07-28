@@ -21,5 +21,3 @@ conda create -n rag-agent python=3.10 -y
 conda activate rag-agent
 pip install -r requirements.txt
 ```
-
-我建议你把每一天的产物（训练日志、截图、遇到的问题）写成一个小的 md 文件并 push 到 GitHub，作为作品集的一部分。
